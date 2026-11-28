@@ -1,1 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narrify</title>
+<meta name="description" content="Narrify is an Android video editor with narration, music, effects and optional Google Drive backup.">
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; background:#0f0f14; color:#eaeaf2; margin:0; line-height:1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 2.2em; margin-bottom: 0.2em; }
+  h2 { margin-top: 1.8em; font-size: 1.3em; }
+  a { color:#a9a4ff; }
+  .tag { color:#b8b8c8; margin-top:0; }
+  footer { margin-top: 3em; color:#9a9ab0; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Narrify</h1>
+  <p class="tag">Trackless Video Editor!</p>
+
+  <h2>What Narrify does</h2>
+  <p>Narrify is an Android app for making videos without a timeline of tracks. You add pictures and video clips, write or record narration, add music and effects, and export the finished video.</p>
+
+  <h2>Google Drive backup (optional)</h2>
+  <p>Narrify can back up your projects and sync them across your own devices using your own Google Drive. It uses the Google Drive permission <code>drive.file</code>, which lets Narrify see only the files and folders that Narrify itself creates. It cannot see your other Drive files. Your backups stay in your own Drive account and are not shared with anyone. You can sign out of Google Drive in the app at any time.</p>
+
+  <h2>Legal</h2>
+  <ul>
+    <li><a href="narrify-privacy-policy.html">Privacy Policy</a></li>
+    <li><a href="narrify-terms-of-use.html">Terms of Use</a></li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions or support: <a href="mailto:narrify.support@gmail.com">narrify.support@gmail.com</a></p>
+
+  <footer>&copy; Narrify. All rights reserved.</footer>
+</main>
+</body>
+</html>
 
